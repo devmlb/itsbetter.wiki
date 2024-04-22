@@ -21,4 +21,4 @@ Ce fichier contient la liste des dernières modifications apportées à l'extens
 
 #### available-mods.json
 
-Ce fichier est au coeur du fonctionnement de  l'extension. C'est ici que sont répertoriés les différents mods dans une liste. Référez-vous à la section "" pour le fonctionnement.
+Ce fichier est au coeur du fonctionnement de  l'extension. C'est ici que sont répertoriés les différents mods dans une liste. Référez-vous à la section [Déclaration d'un mod](https://github.com/devmlb/itsbetter/wiki/Mods#d%C3%A9claration-dun-mod) pour la structure.
