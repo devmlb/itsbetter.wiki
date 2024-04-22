@@ -8,7 +8,8 @@ Dans le jargon d'ItsBetter, les mods sont des fonctionnalités modulables ajout�
 
 ### Déclaration d'un mod
 
-Pour que le service worker Un mod se présente sous la forme suivante :
+Pour que le [service worker](https://github.com/devmlb/itsbetter/wiki/Service-worker) de l'extension détecte le mod et l'ajoute à la liste de ceux disponibles pour l'utilisateur, celui-ci doit être décléré dans le fichier `available-mods.json`.  
+Un mod se présente sous la forme suivante dans `available-mods.json`:
 
 ```json 
 {
