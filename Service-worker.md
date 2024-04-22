@@ -12,3 +12,9 @@ D'après la [documentation officielle](https://developer.chrome.com/docs/extensi
 > Extension service workers are more than network proxies (as web service workers are often described). In addition to the [standard service worker events](https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope#events), they also respond to extension events such as navigating to a new page, clicking a notification, or closing a tab. They're also registered and updated differently from web service workers.
 
 En résumé, un service worker est un script qui s'exécute lorsque des événements bien définis surviennent et applique une action en conséquence. Un service worker **ne s'exécute pas en continu** et **ne peut pas accéder directement à une page web**. Chrome fournit [différentes API](https://developer.chrome.com/docs/extensions/reference/api) pour écouter des événements ou faire des actions.
+
+### Le service worker d'ItsBetter
+
+#### Mise à jour des paramètres
+
+À chaque mise à jour de l'extension, ou lors de son installation, le service worker crée de nouveaux paramètres et nettoie ceux devenus inutiles.
