@@ -34,4 +34,4 @@ Le service worker doit donc être capable d'injecter des fichiers dans toutes le
 3. Injection des fichiers dans la page d'Itslearning selon la liste construite précédemment  
   
 _Note 1 : cette façon de procéder implique que les fichiers de l'extension ne soient pas prioritaires sur ceux d'Itslearning, créant des problèmes pour remplacer les règles CSS par exemple._  
-_Note 2 : le fichier `update-inject.js` permettant d'afficher un message après une mise à jour est automatiquement ajouté_
+_Note 2 : le fichier `update-inject.js` permettant d'afficher un message après une mise à jour est automatiquement ajouté._
