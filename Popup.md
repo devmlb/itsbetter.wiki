@@ -1,7 +1,9 @@
 Fichiers concernés : 
 * `popup.html`
 * `popup.js`
+
 ***
+
 Le popup de l'extension est un simple fichier HTML accompagné d'un fichier JS. Le code JS ne peut pas être intégré directement dans le HTML via la balise `script` pour des raisons de sécurité.  
 À chaque fois que l'utilisateur clique sur l'icône de l'extension, Chrome charge dans une petite fenêtre les deux fichiers.
 
