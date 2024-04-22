@@ -51,7 +51,7 @@ En revanche, une actualisation de la page Itslearning suffit pour que les nouvel
 
 * Pour comprendre le fonctionnement interne d'Itslearning et repérer les classes/id des éléments à modifier, il est absolument nécessaire de s'aider des outils de développement fournis dans Chrome (`Ctrl+Maj+i`).  
 * Les fichiers injectés ne sont pour l'instant pas prioritaires dans l'ordre de chargement des ressources par le navigateur. Il sera donc très souvent nécessaire d'ajouter `!important` dans les règles CSS d'un mod pour remplacer celles d'Itslearning.
-* Lors de l'obtention d'éléments du DOM en JavaScript, il faut garder en tête que ceux-ci ne se trouvent pas forcément dans la frame où est injecté le fichier JS. Il peut donc être intéressant d'utiliser des structures 
+* Lors de l'obtention d'éléments du DOM en JavaScript, il faut garder en tête que ceux-ci ne se trouvent pas forcément dans la frame où est injecté le fichier JS. Il peut donc être intéressant d'utiliser des structures adaptées pour éviter les erreurs dans la console, comme par exemple :
 ``` js
 try {
     ...
@@ -59,4 +59,3 @@ try {
     ...
 }
 ```
-pour éviter les erreurs dans la console.
