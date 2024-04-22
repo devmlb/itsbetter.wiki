@@ -38,4 +38,4 @@ Un mod se présente sous la forme suivante dans `available-mods.json` :
 
 ### Création des fichiers nécessaires
 
-Une fois que le mod est déclaré, il faut créer les fichiers CSS et/ou JS nécessaires à son fonctionnement dans le dossier `mods/`. Chaque fichier requis doit être [ajouté à la liste correspondant à la clé `files` dans `available-mods.json`](d%C3%A9claration-dun-mod).
+Une fois que le mod est déclaré, il faut créer les fichiers CSS et/ou JS nécessaires à son fonctionnement dans le dossier `mods/`. Chaque fichier requis doit être [ajouté à la liste correspondant à la clé `files` dans `available-mods.json`](#d%C3%A9claration-dun-mod).
