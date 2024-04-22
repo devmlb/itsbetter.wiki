@@ -45,7 +45,7 @@ De même, toutes les ressources nécessaires au mod (par exemple des images) doi
 ### Développement d'un mod
 
 À chaque modification du fichier `available-mods.json`, il est nécessaire d'actualiser l'extension dans le [gestionnaire d'extensions de Chrome](chrome://extensions/) avec le bouton `Mettre à jour`.  
-En revanche, une actualisation de la page Itslearning suffit pour que les nouvelles modifications apparaissent lors des modifications des fichiers de mods.  
+En revanche, une actualisation de la page Itslearning suffit pour que les nouvelles modifications apparaissent lors des modifications des fichiers du mods.  
 
 #### Conseils
 
