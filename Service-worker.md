@@ -17,4 +17,8 @@ En résumé, un service worker est un script qui s'exécute lorsque des événem
 
 #### Mise à jour des paramètres
 
-À chaque mise à jour de l'extension, ou lors de son installation, le service worker crée de nouveaux paramètres et nettoie ceux devenus inutiles.
+À chaque mise à jour de l'extension, ou lors de son installation, le service worker crée de nouveaux [paramètres dans le navigateur](https://github.com/devmlb/itsbetter/wiki/Stockage-des-param%C3%A8tres#navigateur) et nettoie ceux devenus inutiles.  
+  
+Pour cela, il compare la liste locale des paramètres avec celle du fichier `available-mods.json`. Les nouveaux mods sont ainsi ajoutés aux paramètres stockés dans le navigateur et inversement, les mods stockés dans le navigateur qui ne sont plus référencés dans `available-mods.json` sont supprimés. Cela permet d'éviter d'éventuels conflits entre d'anciens mods abandonnés et des nouveaux qui porteraient le même id.  
+_Note 1 : le paramètre indiquant si l'extension est activée ou non n'est jamais modifié._  
+_Note 2 : si l'extension vient d'être mise à jour, le paramètre de mise à jour est modifié afin que le message de mise à jour soit affiché_
