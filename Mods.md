@@ -1,14 +1,14 @@
 Fichiers concernés : 
-* `popup.html`
-* `popup.js`
+* fichiers dans `mods/`
+* `available-mods.json`
 
 ***
 
-
+Dans le jargon d'ItsBetter, les mods sont des fonctionnalités modulables ajoutées à l'extension à l'aide de fichiers CSS et JS.
 
 ### Déclaration d'un mod
 
-Un mod se présente sous la forme suivante :
+Pour que le service worker Un mod se présente sous la forme suivante :
 
 ```json 
 {
