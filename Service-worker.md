@@ -21,4 +21,13 @@ En résumé, un service worker est un script qui s'exécute lorsque des événem
   
 Pour cela, il compare la liste locale des paramètres avec celle du fichier `available-mods.json`. Les nouveaux mods sont ainsi ajoutés aux paramètres stockés dans le navigateur et inversement, les mods stockés dans le navigateur qui ne sont plus référencés dans `available-mods.json` sont supprimés. Cela permet d'éviter d'éventuels conflits entre d'anciens mods abandonnés et des nouveaux qui porteraient le même id.  
 _Note 1 : le paramètre indiquant si l'extension est activée ou non n'est jamais modifié._  
-_Note 2 : si l'extension vient d'être mise à jour, le paramètre de mise à jour est modifié afin que le message de mise à jour soit affiché_
+_Note 2 : si l'extension vient d'être mise à jour, le paramètre de mise à jour est modifié afin que le message de mise à jour soit affiché._
+
+#### Injection des fichiers
+
+Itslearning fonctionne quasiment toujours de la même manière : la barre de navigation est chargée dans la frame principale et le contenu de la page est affiché au travers d'une ou plusieurs iframes.  
+  
+Le service worker doit donc être capable d'injecter des fichiers dans toutes les frames. Ainsi, à chaque fois qu'une URL contenant le terme "itslearning" est demandée, le service worker va effectuer les actions suivantes :
+1. Obtention des paramètres stockés dans le navigateur et du contenu de `available-mods.json`
+2. Pour chaque mod **activé**, vérification de la portée de l'injection (toutes les frames ou seulement la principale) et ajout à la liste des fichiers à injecter en conséquence
+3. Injection des fichiers dans la page d'Itslearning selon la liste construite précédemment
