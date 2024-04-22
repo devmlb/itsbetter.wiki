@@ -1,6 +1,10 @@
-### Télécharger les fichiers nécessaires
+### Installation
 
 1. Téléchargez le
+
+### Mise à jour
+
+### Désinstallation
 
 ### Erreurs
 
