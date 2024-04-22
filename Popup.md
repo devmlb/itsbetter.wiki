@@ -1,6 +1,7 @@
 Fichiers concernés : 
 * `popup.html`
 * `popup.js`
+* fichiers dans `mdui/`
 
 ***
 
@@ -9,7 +10,9 @@ Le popup de l'extension est un simple fichier HTML accompagné d'un fichier JS. 
 
 ### UI
 
-Pour rendre l'interface agréable, ItsBetter utilise [MDUI](https://www.mdui.org/en/), une implémentation des composants Material You de Google pour le web.
+Pour rendre l'interface agréable, ItsBetter utilise [MDUI](https://www.mdui.org/en/), une implémentation des composants Material You de Google pour le web.  
+  
+Les ressources nécessaires à la mise en place de l'UI sont disponibles dans le dossier `mdui/`.
 
 ### Génération dynamique des mods
 
