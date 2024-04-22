@@ -30,4 +30,6 @@ Itslearning fonctionne quasiment toujours de la même manière : la barre de nav
 Le service worker doit donc être capable d'injecter des fichiers dans toutes les frames. Ainsi, à chaque fois qu'une URL contenant le terme "itslearning" est demandée, le service worker va effectuer les actions suivantes :
 1. Obtention des paramètres stockés dans le navigateur et du contenu de `available-mods.json`
 2. Pour chaque mod **activé**, vérification de la portée de l'injection (toutes les frames ou seulement la principale) et ajout à la liste des fichiers à injecter en conséquence
-3. Injection des fichiers dans la page d'Itslearning selon la liste construite précédemment
+3. Injection des fichiers dans la page d'Itslearning selon la liste construite précédemment  
+  
+_Note : cette façon de procéder implique que les fichiers de l'extension ne soient pas prioritaires sur ceux d'Itslearning, créant des problèmes pour remplacer les règles CSS par exemple._
