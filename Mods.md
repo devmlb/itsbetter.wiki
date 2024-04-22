@@ -47,5 +47,5 @@ De même, toutes les ressources nécessaires au mod (par exemple des images) doi
 À chaque modification du fichier `available-mods.json`, il est nécessaire d'actualiser l'extension dans le [gestionnaire d'extensions de Chrome](chrome://extensions/) avec le bouton `Mettre à jour`.  
 En revanche, une actualisation de la page Itslearning suffit pour que les nouvelles modifications apparaissent lors des modifications des fichiers de mods.  
   
-Pour comprendre le fonctionnement interne d'Itslearning et repérer les classes/id des éléments à modifier, il est absolument nécessaire de s'aider des outils de développement fournis dans Chrome (`Ctrl+Maj+i`).
+Pour comprendre le fonctionnement interne d'Itslearning et repérer les classes/id des éléments à modifier, il est absolument nécessaire de s'aider des outils de développement fournis dans Chrome (`Ctrl+Maj+i`).  
 De plus, les fichiers injectés ne sont pour l'instant pas prioritaires dans l'ordre de chargement des ressources par le navigateur. Il sera donc très souvent nécessaire d'ajouter `!important` dans les règles CSS d'un mod pour remplacer celles d'Itslearning.
