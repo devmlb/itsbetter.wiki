@@ -8,8 +8,8 @@ Dans le jargon d'ItsBetter, les mods sont des fonctionnalités modulables ajout�
 
 ### Déclaration d'un mod
 
-Pour que le [service worker](https://github.com/devmlb/itsbetter/wiki/Service-worker) de l'extension détecte le mod et l'ajoute à la liste de ceux disponibles pour l'utilisateur, celui-ci doit être décléré dans le fichier `available-mods.json`.  
-Un mod se présente sous la forme suivante dans `available-mods.json`:
+Pour que le [service worker](https://github.com/devmlb/itsbetter/wiki/Service-worker) de l'extension détecte le mod et l'ajoute à la liste de ceux disponibles pour l'utilisateur, celui-ci doit être déclaré dans le fichier `available-mods.json`.  
+Un mod se présente sous la forme suivante dans `available-mods.json` :
 
 ```json 
 {
@@ -25,13 +25,17 @@ Un mod se présente sous la forme suivante dans `available-mods.json`:
 }
 ```
 
-- `id` : identifiant **unique** utilisé par le script de l'extension pour identifier votre mod
-- `title` : titre de votre mod affiché dans le popup de l'extension
-- `desc` : description de votre mod affichée dans le popup de l'extension
-- `frame` : `main` pour que vos fichiers soient injectés dans la frame principale uniquement ou `all` pour qu'ils soient injectés dans toutes les frames (iframes)
-- `default-state` : `true` pour que votre mod soit activé par défaut quand l'utilisateur installe l'extension ou la met à jour, ou au contraire `false`
-- `files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner votre mod ; un chemin est de la forme `/mods/votre-fichier`  
+- `id` : identifiant **unique** utilisé par le [service worker](https://github.com/devmlb/itsbetter/wiki/Service-worker) de l'extension pour identifier le mod
+- `title` : titre du mod affiché dans le popup de l'extension
+- `desc` : description du mod affichée dans le popup de l'extension
+- `frame` : `main` pour que les fichiers du mod soient injectés dans la frame principale uniquement ou `all` pour qu'ils soient injectés dans toutes les frames (iframes)
+- `default-state` : `true` pour que le mod soit activé par défaut quand l'utilisateur installe l'extension ou la met à jour, ou au contraire `false`
+- `files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod ; un chemin est de la forme `/mods/votre-fichier`  
 *Note : le `/` initial n'est pas obligatoire*
-- Facultatif *(non implémenté pour l'instant)* `matches` : la ou les URL pour lesquelles votre mod sera appliqué
-- `version` : la version de votre mod affichée dans le popup de l'extension
-- `hidden` : `true` pour que votre mod soit affiché dans le popup de l'extension, ou au contraire `false`
+- Facultatif *(non implémenté pour l'instant)* `matches` : la ou les URL pour laquelle/lesquelles le mod sera appliqué
+- `version` : la version du mod affichée dans le popup de l'extension
+- `hidden` : `true` pour que le mod soit affiché dans le popup de l'extension, ou au contraire `false`
+
+### Création des fichiers nécessaires
+
+Une fois que le mod est déclaré, il faut créer les fichiers CSS et/ou JS nécessaires à son fonctionnement dans le dossier `mods/`. Chaque fichier requis doit être [ajouté à la liste correspondant à la clé `files` dans `available-mods.json`](d%C3%A9claration-dun-mod).
