@@ -12,4 +12,4 @@ Pour rendre l'interface agréable, ItsBetter utilise [MDUI](https://www.mdui.org
 ### Génération dynamique des mods
 
 La liste des mods disponibles n'est pas incluse dans le fichier HTML. Elle est générée avec du JS. Le code se charge d'obtenir la liste des paramètres stockée dans le navigateur et également les informations contenues dans le fichiers `available-mods.json`.  
-Ensuite, pour chaque paramètre, un élément est ajouté au code HTML : la version, le titre et la description sont récupérés dans depuis `available-mods.json`, et l'état (activé/désactivé) depuis le stockage du navigateur.
+Ensuite, pour chaque paramètre, un élément est ajouté au code HTML : la version, le titre et la description sont récupérés depuis `available-mods.json`, et l'état (activé/désactivé) depuis le stockage du navigateur.
