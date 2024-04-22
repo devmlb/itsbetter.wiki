@@ -27,6 +27,7 @@ _Note 2 : si l'extension vient d'être mise à jour, le paramètre de mise à jo
 #### Injection des fichiers
 
 ItsBetter injecte les fichiers de façon [programmatique](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts#programmatic) et non [statique](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts#static-declarative) afin de permettre à l'utilisateur de choisir les mods à activer.  
+  
 _Note 1 : cette façon de procéder implique que les fichiers de l'extension ne soient pas prioritaires sur ceux d'Itslearning, créant des problèmes pour remplacer les règles CSS par exemple._  
   
 Itslearning fonctionne quasiment toujours de la même manière : la barre de navigation est chargée dans la frame principale et le contenu de la page est affiché au travers d'une ou plusieurs iframes.  
