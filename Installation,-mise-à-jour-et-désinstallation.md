@@ -28,7 +28,7 @@
 3. Cliquez sur le bouton `Supprimer` correspondant à l'extension ItsBetter
 4. L'extension a correctement été désinstallée !
 
-### Erreurs
+### Erreurs avec l'outil Chrome
 
 #### Impossible de localiser le répertoire d'installation de Chrome
 
