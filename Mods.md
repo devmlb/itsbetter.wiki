@@ -31,7 +31,7 @@ Un mod se présente sous la forme suivante dans `available-mods.json` :
 - `frame` : `main` pour que les fichiers du mod soient injectés dans la frame principale uniquement ou `all` pour qu'ils soient injectés dans toutes les frames (iframes)
 - `default-state` : `true` pour que le mod soit activé par défaut quand l'utilisateur installe l'extension ou la met à jour, ou au contraire `false`
 - `files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod ; un chemin est de la forme `/mods/votre-fichier`  
-*Note : le `/` initial n'est pas obligatoire*
+> Note : le `/` initial n'est pas obligatoire
 - Facultatif *(non implémenté pour l'instant)* `matches` : la ou les URL pour laquelle/lesquelles le mod sera appliqué
 - `version` : la version du mod affichée dans le popup de l'extension
 - `hidden` : `true` pour que le mod soit affiché dans le popup de l'extension, ou au contraire `false`
