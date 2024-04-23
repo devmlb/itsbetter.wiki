@@ -21,14 +21,15 @@ En résumé, un service worker est un script qui s'exécute lorsque des événem
   
 Pour cela, il compare la liste locale des paramètres avec celle du fichier `available-mods.json`. Les nouveaux mods sont ainsi ajoutés aux paramètres stockés dans le navigateur et inversement, les mods stockés dans le navigateur qui ne sont plus référencés dans `available-mods.json` sont supprimés. Cela permet d'éviter d'éventuels conflits entre d'anciens mods abandonnés et des nouveaux qui porteraient le même id.  
   
-_Note 1 : le paramètre indiquant si l'extension est activée ou non n'est jamais modifié._  
-_Note 2 : si l'extension vient d'être mise à jour, le paramètre de mise à jour est modifié afin que le message de mise à jour soit affiché._
+> Note 1 : le paramètre indiquant si l'extension est activée ou non n'est jamais modifié.  
+  
+> Note 2 : si l'extension vient d'être mise à jour, le paramètre de mise à jour est modifié afin que le message de mise à jour soit affiché.
 
 #### Injection des fichiers
 
 ItsBetter injecte les fichiers de façon [programmatique](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts#programmatic) et non [statique](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts#static-declarative) afin de permettre à l'utilisateur de choisir les mods à activer.  
   
-_Note 1 : cette façon de procéder implique que les fichiers de l'extension ne soient pas prioritaires sur ceux d'Itslearning, créant des problèmes pour remplacer les règles CSS par exemple._  
+> Note 1 : cette façon de procéder implique que les fichiers de l'extension ne soient pas prioritaires sur ceux d'Itslearning, créant des problèmes pour remplacer les règles CSS par exemple.  
   
 Itslearning fonctionne quasiment toujours de la même manière : la barre de navigation est chargée dans la frame principale et le contenu de la page est affiché au travers d'une ou plusieurs iframes.  
   
@@ -37,4 +38,4 @@ Le service worker doit donc être capable d'injecter des fichiers dans toutes le
 2. Pour chaque mod **activé**, vérification de la portée de l'injection (toutes les frames ou seulement la principale) et ajout à la liste des fichiers à injecter en conséquence
 3. Injection des fichiers dans la page d'Itslearning selon la liste construite précédemment  
   
-_Note 2 : le fichier `update-inject.js` permettant d'afficher un message après une mise à jour est automatiquement ajouté quand il y a besoin._
+> Note 2 : le fichier `update-inject.js` permettant d'afficher un message après une mise à jour est automatiquement ajouté quand il y a besoin.
