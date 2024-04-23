@@ -1,19 +1,36 @@
 ### Installation
 
-1. Téléchargez [la dernière version des fichiers `itsbetter.crx` et `Installer_ItsBetter.exe`](https://github.com/devmlb/itsbetter/releases/latest) sur votre ordinateur
-2. Ouvrez le [gestionnaire d'extensions de Chrome](chrome://extensions/) en entrant `chrome://extensions/` dans la barre d'adresse
+#### Google Chrome
+
+1. Téléchargez sur votre ordinateur [la dernière version des fichiers `itsbetter.crx` et `Outil_Chrome_ItsBetter.exe`](https://github.com/devmlb/itsbetter/releases/latest)
+2. Ouvrez le gestionnaire d'extensions de Chrome en entrant `chrome://extensions/` dans la barre d'adresse
 3. Glissez le fichier `itsbetter.crx` sur la page depuis votre gestionnaire de fichier
-4. Lancez `Installer_ItsBetter.exe` et cliquez sur `Autoriser ItsBetter`
-5. Redémarrer Chrome
-6. L'extension est installée !
+4. Lancez `Outil_Chrome_ItsBetter.exe`, autorisez l'application à s'exécuter dans le popup d'UAC et cliquez sur `Autoriser ItsBetter`
+5. Redémarrez Chrome en entrant `chrome://restart` dans la barre d'adresse (tous vos onglets seront réouverts)
+6. Félicitations, l'extension est installée !
 
 ### Mise à jour
 
+#### Google Chrome
+
+1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.crx`](https://github.com/devmlb/itsbetter/releases/latest)
+2. Ouvrez le gestionnaire d'extensions de Chrome en entrant `chrome://extensions/` dans la barre d'adresse
+3. Glissez le fichier `itsbetter.crx` sur la page depuis votre gestionnaire de fichier
+4. Félicitations, l'extension a été mise à jour !
+
 ### Désinstallation
+
+#### Google Chrome
+
+1. Si ce n'est pas déjà fait, téléchargez sur votre ordinateur [le fichier `Outil_Chrome_ItsBetter.exe`](https://github.com/devmlb/itsbetter/releases/latest)
+2. Lancez `Outil_Chrome_ItsBetter.exe`, autorisez l'application à s'exécuter dans le popup d'UAC et cliquez sur `Supprimer l'autorisation`
+3. Ouvrez le gestionnaire d'extensions de Chrome en entrant `chrome://extensions/` dans la barre d'adresse
+3. Cliquez sur le bouton `Supprimer` correspondant à l'extension ItsBetter
+4. L'extension a correctement été désinstallée !
 
 ### Erreurs
 
-#### Impossible de localiser le répertoire d'installation de Chrome.
+#### Impossible de localiser le répertoire d'installation de Chrome
 
 #### Impossible de localiser le répertoire d'installation d'ItsBetter. Avez-vous bien installé l'extension ?
 
