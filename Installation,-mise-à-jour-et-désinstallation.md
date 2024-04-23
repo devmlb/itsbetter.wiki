@@ -35,6 +35,8 @@
 
 #### Impossible de localiser le répertoire d'installation de Chrome
 
+L'outil cherche l'id de l'extension dans le répertoire d'installation de Chrome. Un répertoire par défaut convenant pour la majorité des utilisateurs est défini dans le code de l'outil, mais il se peut que Chrome soit installé à un autre emplacement sur votre système. Vérifiez que le répertoire `%LOCALAPPDATA%\Local\Google\Chrome\User Data\Default\Extensions` existe. Si ce n'est pas le cas, l'outil n'est pas encore capable de demander le chemin vers votre installation de Chrome, mais cela est prévu dans de futures mises à jour.
+
 #### Impossible de localiser le répertoire d'installation d'ItsBetter. Avez-vous bien installé l'extension ?
 
 Les extensions Chrome sont présente dans un répertoire du système destiné à Chrome. Le code source de celles-ci est contenu dans un dossier dont le nom est l'id de l'extension. L'outil parcours ainsi ces dossiers pour obtenir l'id de l'extension automatiquement dans l'optique de l'autoriser grâce à une clé du registre.  
@@ -42,9 +44,11 @@ Si l'outil ne parvient pas à détecter où est installée l'extension, cela sig
 
 #### Impossible d'ajouter les clés au registre / Impossible de supprimer les clés du registre
 
+Cette erreur signifie que l'outil ne peut pas accéder au registre de Windows pour ajouter ou supprimer les clés nécessaires pour autoriser ItsBetter. Signalez-la pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
+
 #### Erreur inconnue
 
-Une erreur nom prévue dans le code de l'outil est survenue. Signalez-la pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
+Une erreur non prévue dans le code de l'outil est survenue. Signalez-la pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
 
 #### Dernière solution : cloner les sources
 
