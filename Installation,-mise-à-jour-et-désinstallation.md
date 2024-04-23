@@ -37,9 +37,14 @@
 
 #### Impossible de localiser le répertoire d'installation d'ItsBetter. Avez-vous bien installé l'extension ?
 
+Les extensions Chrome sont présente dans un répertoire du système destiné à Chrome. Le code source de celles-ci est contenu dans un dossier dont le nom est l'id de l'extension. L'outil parcours ainsi ces dossiers pour obtenir l'id de l'extension automatiquement dans l'optique de l'autoriser grâce à une clé du registre.  
+Si l'outil ne parvient pas à détecter où est installée l'extension, cela signifie forcément qu'elle n'est pas installée. Assurez-vous qu'elle est bien listée dans le gestionnaire d'extensions de Chrome à l'adresse `chrome://extensions/`, même si un message indiquant qu'elle ne peut pas être activée est affiché. Si ce n'est pas le cas, essayez de glisser de nouveau le fichier `itsbetter.crx`.
+
 #### Impossible d'ajouter les clés au registre / Impossible de supprimer les clés du registre
 
 #### Erreur inconnue
+
+Une erreur nom prévue dans le code de l'outil est survenue. Signalez-la pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
 
 #### Dernière solution : cloner les sources
 
