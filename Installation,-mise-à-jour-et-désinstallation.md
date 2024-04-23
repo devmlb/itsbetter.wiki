@@ -17,6 +17,6 @@
 
 #### Impossible de localiser le répertoire d'installation d'ItsBetter. Avez-vous bien installé l'extension ?
 
-#### Impossible d'ajouter les clés au registre
+#### Impossible d'ajouter les clés au registre / Impossible de supprimer les clés du registre
 
 #### Erreur inconnue
