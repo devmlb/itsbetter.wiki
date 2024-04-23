@@ -2,9 +2,7 @@
   
 ### Ressources
 
-#### Installation
-
-*
+* https://github.com/devmlb/itsbetter/wiki/Installation,-mise-%C3%A0-jour-et-d%C3%A9sinstallation
 
 #### Fonctionnement
 
