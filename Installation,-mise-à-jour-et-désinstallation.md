@@ -12,6 +12,13 @@
 5. Redémarrez Chrome en entrant `chrome://restart` dans la barre d'adresse (tous vos onglets seront réouverts)
 6. Félicitations, l'extension est installée !
 
+#### Mozilla Firefox
+
+1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.xpi`](https://github.com/devmlb/itsbetter/releases/latest)
+2. Ouvrez-le avec Firefox
+3. Ouvrez le gestionnaire d'extensions de Firefox en entrant `about:addons` dans la barre d'adresse
+4. Cliquez sur ItsBetter puis sur l'onglet `Permissions` et activez `Accéder à vos données pour *://elyco.itslearning.com`
+
 ### Mise à jour
 
 #### Google Chrome sur Windows
