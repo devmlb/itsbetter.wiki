@@ -37,3 +37,7 @@
 #### Impossible d'ajouter les clés au registre / Impossible de supprimer les clés du registre
 
 #### Erreur inconnue
+
+#### Dernière solution : cloner les sources
+
+Si l'aide fournie ou les mises à jour n'ont pu résoudre votre problème, vous pouvez directement [cloner les sources](https://github.com/devmlb/itsbetter#charger-la-derni%C3%A8re-version-de-lextension-%C3%A0-partir-des-sources).
