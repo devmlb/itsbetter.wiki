@@ -20,6 +20,14 @@
 4. Cliquez sur ItsBetter puis sur l'onglet `Permissions` et activez `Accéder à vos données pour *://elyco.itslearning.com`
 5. Félicitations, l'extension est installée !
 
+#### Opera
+
+1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.crx`](https://github.com/devmlb/itsbetter/releases/latest)
+2. Ouvrez le gestionnaire d'extensions d'Opera en entrant `opera://extensions/` dans la barre d'adresse
+3. Glissez le fichier `itsbetter.crx` sur la page depuis votre gestionnaire de fichier
+4. Un message apparait sur le gestionnaire ; cliquez sur le bouton `Installer`
+5. Félicitations, l'extension est installée !
+
 ### Mise à jour
 
 #### Google Chrome sur Windows
@@ -35,6 +43,13 @@
 2. Ouvrez-le avec Firefox
 3. Félicitations, l'extension a été mise à jour !
 
+#### Opera
+
+1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.crx`](https://github.com/devmlb/itsbetter/releases/latest)
+2. Ouvrez le gestionnaire d'extensions d'Opera en entrant `opera://extensions/` dans la barre d'adresse
+3. Glissez le fichier `itsbetter.crx` sur la page depuis votre gestionnaire de fichier
+4. Félicitations, l'extension a été mise à jour !
+
 ### Désinstallation
 
 #### Google Chrome sur Windows
@@ -49,6 +64,12 @@
 
 1. Ouvrez le gestionnaire d'extensions de Firefox en entrant `about:addons` dans la barre d'adresse
 2. Cliquez sur les trois points à côté d'ItsBetter et appuyez sur `Supprimer`
+3. L'extension a correctement été désinstallée !
+
+#### Opera
+
+1. Ouvrez le gestionnaire d'extensions d'Opera en entrant `opera://extensions/` dans la barre d'adresse
+2. Cliquez sur le bouton `Enlever` correspondant à l'extension ItsBetter
 3. L'extension a correctement été désinstallée !
 
 ### Erreurs avec l'outil Chrome
