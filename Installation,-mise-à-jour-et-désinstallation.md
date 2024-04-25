@@ -64,11 +64,11 @@ Si l'outil ne parvient pas à détecter où est installée l'extension, cela sig
 
 #### Impossible d'ajouter les clés au registre / Impossible de supprimer les clés du registre
 
-Cette erreur signifie que l'outil ne peut pas accéder au registre de Windows pour ajouter ou supprimer les clés nécessaires pour autoriser ItsBetter. Signalez-la pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
+Cette erreur signifie que l'outil ne peut pas accéder au registre de Windows pour ajouter ou supprimer les clés nécessaires pour autoriser ItsBetter. [Signalez-la](https://github.com/devmlb/itsbetter/issues) pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
 
 #### Erreur inconnue
 
-Une erreur non prévue dans le code de l'outil est survenue. Signalez-la pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
+Une erreur non prévue dans le code de l'outil est survenue. [Signalez-la](https://github.com/devmlb/itsbetter/issues) pour qu'elle soit corrigée. En attendant, vous pouvez [cloner les sources](#derni%C3%A8re-solution--cloner-les-sources).
 
 #### Dernière solution : cloner les sources
 
