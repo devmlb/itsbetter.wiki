@@ -3,7 +3,7 @@
 #### Google Chrome sur Windows
 
 1. Téléchargez sur votre ordinateur [la dernière version des fichiers `itsbetter.crx` et `Outil_Chrome_ItsBetter.exe`](https://github.com/devmlb/itsbetter/releases/latest)
-2. Ouvrez le gestionnaire d'extensions de Chrome en entrant `chrome://extensions/` dans la barre d'adresse
+2. Ouvrez le gestionnaire d'extensions de Chrome en entrant `chrome://extensions/` dans la barre d'adresse et activez le mode développeur en cliquant sur le bouton en haut à droite
 3. Glissez le fichier `itsbetter.crx` sur la page depuis votre gestionnaire de fichier
 4. Lancez `Outil_Chrome_ItsBetter.exe`, autorisez l'application à s'exécuter dans le popup d'UAC et cliquez sur `Autoriser ItsBetter`
 
