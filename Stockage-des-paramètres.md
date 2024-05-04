@@ -17,10 +17,6 @@ Chrome offre la possibilité aux extensions de disposer d'un "espace de stockage
 
 ### Fichiers propres à l'extension
 
-#### release.json
-
-Ce fichier contient la liste des dernières modifications apportées à l'extension qui sont affichées dans le message de mise à jour. Ce fichier doit être complété avant la publication de chaque nouvelle mise à jour.
-
 #### available-mods.json
 
 Ce fichier est au cœur du fonctionnement de  l'extension. C'est ici que sont répertoriés les différents mods dans une liste. Référez-vous à la section [Déclaration d'un mod](https://github.com/devmlb/itsbetter/wiki/Mods#d%C3%A9claration-dun-mod) pour la structure.
