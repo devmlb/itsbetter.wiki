@@ -26,13 +26,13 @@ Un mod se présente sous la forme suivante dans `available-mods.json` :
 }
 ```
 
-- `id` : identifiant **unique** utilisé par le [service worker](https://github.com/devmlb/itsbetter/wiki/Service-worker) de l'extension pour identifier le mod ; il doit être de la forme `mod-id-du-mod`
+- `id` : identifiant **unique** utilisé par le [service worker](https://github.com/devmlb/itsbetter/wiki/Service-worker) de l'extension pour identifier le mod ; il doit être de la forme `mod-nom-du-mod`
 - `title` : titre du mod affiché dans le popup de l'extension
 - `desc` : description du mod affichée dans le popup de l'extension
 - `frame` : `main` pour que les fichiers du mod soient injectés dans la frame principale uniquement ou `all` pour qu'ils soient injectés dans toutes les frames (iframes)
 - `default-state` : `true` pour que le mod soit activé par défaut quand l'utilisateur installe l'extension ou la met à jour, ou au contraire `false`
-- `chromium-files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod sur les navigateurs basés sur Chromium ; un chemin est de la forme `/mods/id-du-mod/votre-fichier`  
-- `firefox-files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod sur Firefox ; un chemin est de la forme `/mods/id-du-mod/votre-fichier`  
+- `chromium-files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod sur les navigateurs basés sur Chromium ; un chemin est de la forme `/mods/nom-du-mod/votre-fichier`  
+- `firefox-files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod sur Firefox ; un chemin est de la forme `/mods/nom-du-mod/votre-fichier`  
 > Note 1 : le `/` initial n'est pas obligatoire  
   
 > Note 2 : les fichiers listés pour `chromium-files` et `firefox-files` peuvent être identiques si les deux types de navigateurs les font fonctionner de la même manière ; certaines fonctionnalités sont propres à chacun d'entre eux, il faudra donc dans ce cas créer un fichier pour les navigateurs basés sur Chromium et un autre pour Firefox
@@ -42,8 +42,8 @@ Un mod se présente sous la forme suivante dans `available-mods.json` :
 
 ### Création des fichiers nécessaires
 
-Une fois que le mod est déclaré, il faut créer les fichiers CSS et/ou JS nécessaires à son fonctionnement dans le dossier `mods/id-du-mod/`. Chaque fichier requis doit être [ajouté à la liste correspondant à la clé `chromium-files` et/ou `firefox-files` dans `available-mods.json`](#d%C3%A9claration-dun-mod). **Attention : chaque nom de fichier doit être unique, il est donc recommandé d'utiliser l'id du mod suivi si besoin d'un suffixe.**  
-De même, toutes les ressources nécessaires au mod (par exemple des images) doivent être stockées dans `mods/id-du-mod/`. Elles ne doivent cependant pas être déclarées : seul vos fichiers CSS et/ou JS devront y accéder.
+Une fois que le mod est déclaré, il faut créer les fichiers CSS et/ou JS nécessaires à son fonctionnement dans le dossier `mods/nom-du-mod/`. Chaque fichier requis doit être [ajouté à la liste correspondant à la clé `chromium-files` et/ou `firefox-files` dans `available-mods.json`](#d%C3%A9claration-dun-mod). **Attention : chaque nom de fichier doit être unique, il est donc recommandé d'utiliser le nom du mod suivi si besoin d'un suffixe.**  
+De même, toutes les ressources nécessaires au mod (par exemple des images) doivent être stockées dans `mods/nom-du-mod/`. Elles ne doivent cependant pas être déclarées : seul vos fichiers CSS et/ou JS devront y accéder.
 
 ### Développement d'un mod
 
