@@ -18,7 +18,8 @@ Un mod se présente sous la forme suivante dans `available-mods.json` :
     "desc": "Transforme le menu personnel en menu flottant et unifie son apparence",
     "frame": "main",
     "default-state": true,
-    "files": ["/mods/float-perso-menu.css"],
+    "chromium-files": ["/mods/float-perso-menu/float-perso-menu.css"],
+    "firefox-files": ["/mods/float-perso-menu/float-perso-menu.css"],
     "matches": ["https://*.itslearning.com/*"],
     "version": "v1.0",
     "hidden": false
@@ -30,8 +31,11 @@ Un mod se présente sous la forme suivante dans `available-mods.json` :
 - `desc` : description du mod affichée dans le popup de l'extension
 - `frame` : `main` pour que les fichiers du mod soient injectés dans la frame principale uniquement ou `all` pour qu'ils soient injectés dans toutes les frames (iframes)
 - `default-state` : `true` pour que le mod soit activé par défaut quand l'utilisateur installe l'extension ou la met à jour, ou au contraire `false`
-- `files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod ; un chemin est de la forme `/mods/votre-fichier`  
-> Note : le `/` initial n'est pas obligatoire
+- `chromium-files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod sur les navigateurs basés sur Chromium ; un chemin est de la forme `/mods/votre-fichier`  
+- `firefox-files` : liste des chemins des fichiers CSS et/ou JS mélangés nécessaires pour faire fonctionner le mod sur Firefox ; un chemin est de la forme `/mods/votre-fichier`  
+> Note 1 : le `/` initial n'est pas obligatoire  
+  
+> Note 2 : les fichiers listés pour `chromium-files` et `firefox-files` peuvent être identiques si les deux types de navigateurs les font fonctionner de la même manière ; certaines fonctionnalités sont propres à chacun d'entre eux, il faudra donc dans ce cas créer un fichier pour les navigateurs basés sur Chromium et un autre pour Firefox
 - Facultatif *(non implémenté pour l'instant)* `matches` : la ou les URL pour laquelle/lesquelles le mod sera appliqué
 - `version` : la version du mod affichée dans le popup de l'extension
 - `hidden` : `true` pour que le mod soit affiché dans le popup de l'extension, ou au contraire `false`
