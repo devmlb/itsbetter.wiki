@@ -42,7 +42,7 @@ Un mod se présente sous la forme suivante dans `available-mods.json` :
 
 ### Création des fichiers nécessaires
 
-Une fois que le mod est déclaré, il faut créer les fichiers CSS et/ou JS nécessaires à son fonctionnement dans le dossier `mods/id-du-mod/`. Chaque fichier requis doit être [ajouté à la liste correspondant à la clé `files` dans `available-mods.json`](#d%C3%A9claration-dun-mod).  
+Une fois que le mod est déclaré, il faut créer les fichiers CSS et/ou JS nécessaires à son fonctionnement dans le dossier `mods/id-du-mod/`. Chaque fichier requis doit être [ajouté à la liste correspondant à la clé `chromium-files` et/ou `firefox-files` dans `available-mods.json`](#d%C3%A9claration-dun-mod).  
 **Attention : chaque nom de fichier doit être unique, il est donc recommandé d'utiliser l'id du mod suivi si besoin d'un suffixe.**  
 De même, toutes les ressources nécessaires au mod (par exemple des images) doivent être stockées dans `mods/id-du-mod/`. Elles ne doivent cependant pas être déclarées : seul vos fichiers CSS et/ou JS devront y accéder.
 
