@@ -17,7 +17,7 @@
 1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.xpi`](https://github.com/devmlb/itsbetter/releases/latest)
 2. Ouvrez-le avec Firefox
 3. Ouvrez le gestionnaire d'extensions de Firefox en entrant `about:addons` dans la barre d'adresse
-4. Cliquez sur ItsBetter puis sur l'onglet `Permissions` et activez `Accéder à vos données pour *://elyco.itslearning.com`
+4. Cliquez sur ItsBetter puis sur l'onglet `Permissions` et activez `Accéder à vos données pour les sites du domaine https://itslearning.com`
 5. Félicitations, l'extension est installée !
 
 #### Opera
