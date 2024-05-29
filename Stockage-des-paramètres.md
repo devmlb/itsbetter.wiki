@@ -1,6 +1,5 @@
 Fichiers concernés : 
 * `available-mods.json`
-* `release.json`
 
 ***
 
