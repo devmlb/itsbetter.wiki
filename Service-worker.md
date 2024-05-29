@@ -1,5 +1,5 @@
 Fichier concerné : 
-* `background.js`
+* `internal/background.js`
 
 ***
 
