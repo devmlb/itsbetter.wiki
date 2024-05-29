@@ -1,6 +1,6 @@
 Fichiers concernés : 
-* `popup.html`
-* `popup.js`
+* `internal/popup.html`
+* `internal/popup.js`
 * fichiers dans `mdui/`
 
 ***
