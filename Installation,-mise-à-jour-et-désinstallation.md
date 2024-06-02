@@ -14,10 +14,8 @@
 
 #### Mozilla Firefox
 
-1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.xpi`](https://github.com/devmlb/itsbetter/releases/latest)
-2. Ouvrez-le avec Firefox
-3. Ouvrez le gestionnaire d'extensions de Firefox en entrant `about:addons` dans la barre d'adresse
-4. Félicitations, l'extension est installée !
+1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.xpi`](https://github.com/devmlb/itsbetter/releases/latest) depuis Firefox
+2. Félicitations, l'extension est installée !
 
 #### Opera
 
@@ -38,9 +36,8 @@
 
 #### Mozilla Firefox
 
-1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.xpi`](https://github.com/devmlb/itsbetter/releases/latest)
-2. Ouvrez-le avec Firefox
-3. Félicitations, l'extension a été mise à jour !
+1. Téléchargez sur votre ordinateur [la dernière version du fichier `itsbetter.xpi`](https://github.com/devmlb/itsbetter/releases/latest) depuis Firefox
+2. Félicitations, l'extension a été mise à jour !
 
 #### Opera
 
